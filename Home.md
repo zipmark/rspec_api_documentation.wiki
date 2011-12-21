@@ -1,0 +1,1 @@
+Welcome to the rspec_api_documentation wiki!
