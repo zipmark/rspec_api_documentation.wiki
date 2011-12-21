@@ -86,6 +86,29 @@ Sends the request to the app.
 
 ### last_response
 
+The last response from the app.
+
 ### params
 
+Get a hash of parameters that will be sent. In the following example the params hash would be: 
+
+`{ :name => "My Order" }`
+
+       resource "Orders" do
+          parameter :name
+
+          let(:name) { "My Order" }
+       end
+
 ### query_string
+
+Data that will be sent as a query string instead of post data. Used in GET requests. In the following example the request will be `GET /orders?name=My+Order`.
+
+       resource "Orders" do
+          parameter :name
+
+          let(:name) { "My Order" }
+
+          get "/orders" do
+          end
+       end
