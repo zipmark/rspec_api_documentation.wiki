@@ -1,4 +1,4 @@
 Welcome to the rspec_api_documentation wiki!
 
-[[Setting up RspecApiDocumentation]]
-[[DSL]]
+* [[Setting up RspecApiDocumentation]]
+* [[DSL]]
