@@ -1,8 +1,6 @@
-## Example Group Methods
-
 ### example
 
-Create an Order with the name passed in. The following example will create the document `orders/creating_an_order.html`.
+This test describes an `Orders` resource that supports the HTTP POST verb. The test defines a `name` parameter. There is one example, which creates an Order with the name parameter bound to "My Order." When this example is run, the document `orders/creating_an_order.html` will be generated.
 
        resource "Orders" do
           parameter :name
@@ -12,9 +10,12 @@ Create an Order with the name passed in. The following example will create the d
           post "/orders" do
             example "Creating an order" do
               do_request
+              # make assertions on last_response
             end
           end
        end
+
+## Example Group Methods
 
 ### resource
 
