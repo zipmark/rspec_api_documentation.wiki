@@ -1,10 +1,8 @@
-## Class Methods
-
-### callback
+## Example Group Methods
 
 ### example
 
-Create an example with the name passed in. The following example will create the document `orders/creating_an_order.html`.
+Create an Order with the name passed in. The following example will create the document `orders/creating_an_order.html`.
 
        resource "Orders" do
           parameter :name
@@ -16,6 +14,13 @@ Create an example with the name passed in. The following example will create the
               do_request
             end
           end
+       end
+
+### resource
+
+Create a set of documentation examples that go together. Acts as a describe block.
+
+       resource "Orders" do
        end
 
 ### get, post, put, delete
@@ -43,13 +48,6 @@ List a parameter on the outputted documentation. Also will send a `let()` variab
           let(:name) { "My Order" }
        end
 
-### resource
-
-Create a set of documentation examples that go together. Acts as a describe block.
-
-       resource "Orders" do
-       end
-
 ### required_parameters
 
 This lists parameters on the outputted documentation as required.
@@ -71,6 +69,8 @@ This scopes parameters that are sent underneath a key. In the following example 
 
           let(:name) { "My Order" }
        end
+
+### callback
 
 ### trigger_callback
 
