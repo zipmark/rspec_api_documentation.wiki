@@ -2,11 +2,11 @@
 
 Add RspecApiDocumentation to your Gemfile
 
-        gem 'rspec_api_documentation', :git => "git://github.com/zipmark/rspec_api_documentation.git"
+    gem 'rspec_api_documentation', :git => "git://github.com/zipmark/rspec_api_documentation.git"
 
 Bundle it!
 
-        $ bundle
+    $ bundle
 
 
 ## Configuration
@@ -21,6 +21,20 @@ See the example app for how to use the DSL.
 
 ## Generate Documentation
 
-In order to generate documentation run the following command:
+The gem contains a Railtie that defines a rake task for generating docs easily with Rails.
 
-        $ rake docs:generate
+    $ rake docs:generate
+
+If you are not using Rails, you can use Rake with the following Task:
+
+    require 'rspec/core/rake_task'
+
+    desc 'Generate API request documentation from API specs'
+      RSpec::Core::RakeTask.new('docs:generate') do |t|
+      t.pattern = 'spec/acceptance/**/*_spec.rb'
+      t.rspec_opts = ["--format RspecApiDocumentation::ApiFormatter"]
+    end
+
+If you are not using Rake:
+
+    $ rspec spec/ --format RspecApiDocumentation::ApiFormatter
