@@ -4,6 +4,7 @@
 * Bug fixes around requiring dependencies
 
 ## 0.5.0
+* Remove Rack::Test hard dependency
 * JSON keys in a request changed:
   * method -> request_method
   * route -> request_path
