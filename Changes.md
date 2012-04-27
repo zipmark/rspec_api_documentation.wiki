@@ -10,10 +10,11 @@
   * route -> request_path
 * TestClient became RackTestClient in removing Rack::Test
 * OAuth2MACClient added, currently only supports client credentials
-* last_response was hidden, use one of the following methods to access requests/responses
+* last_response was hidden, use one of the following methods to access responses data
   * response_headers
   * status
   * response_body
+* helper methods added for asserting on callbacks
   * request_method
   * request_headers
   * request_body
