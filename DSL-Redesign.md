@@ -82,3 +82,11 @@ resource "Gems" do
   end
 end
 ```
+
+***
+
+At RailsConf Sam and I came up with the following DSL:
+
+https://gist.github.com/ca8dee943b36237d8109
+
+-- Eric
