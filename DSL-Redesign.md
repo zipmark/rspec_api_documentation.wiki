@@ -39,7 +39,7 @@ end
 # Resources are defined the usual way.
 resource "Gems" do
 
-  # Instead of creating one document per example, create one document per HTTP context,
+  # Instead of creating one document per example, create one document per endpoint context,
   # e.g, the following. We require users to provide the document title here as well.
   get "/api/v1/gems", "Listing all of your gems" do
 
@@ -90,3 +90,7 @@ At RailsConf Sam and I came up with the following DSL:
 https://gist.github.com/ca8dee943b36237d8109
 
 -- Eric
+
+*** 
+
+Eric, your example uses "request" where mine has "context." I support making request an alias to context. Also, that gist still shows a scenario object yielding from the endpoint contexts, which I think is an oversight.
