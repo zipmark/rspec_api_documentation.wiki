@@ -64,7 +64,14 @@ resource "Gems" do
 
   # It's perfectly fine to create another document for the same endpoint. Here we show
   # what it might look like to document the case where query parameters are provided.
-  get "/api/v1/gems?q=:search_term", "Searching your gems" do
+  # The rubygems.org api actually uses a /api/v1/search endpoint for this...
+  get "/api/v1/gems", "Searching your gems" do
+    parameter :query, "A single term that will be compared to your gems' names"
+
+    required_parameter :query
+
+    let(:query) { "api_doc" }
+
     context "JSON" do
       include_context :json
 
