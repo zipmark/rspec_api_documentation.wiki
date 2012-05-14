@@ -1,5 +1,9 @@
 # Changes
 
+## 0.5.2
+* Split out DSL into multiple source files
+* Update for latest rspec
+
 ## 0.5.1
 * Bug fixes around requiring dependencies
 
