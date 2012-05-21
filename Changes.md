@@ -1,5 +1,9 @@
 # Changes
 
+## 0.6.0
+* Added wURL - Thanks [TildeWill](https://github.com/TildeWill)
+  * Use the WurlWriter to try it out
+
 ## 0.5.2
 * Split out DSL into multiple source files
 * Update for latest rspec
