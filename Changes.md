@@ -1,5 +1,9 @@
 # Changes
 
+## Latest
+* Removed passing headers into ClientBase, you set headers via the DSL `header "Accept", "application/json"`
+* url_prefix now has a leading `/` and no trailing `/`
+
 ## 0.6.0
 * Added wURL - Thanks [TildeWill](https://github.com/TildeWill)
   * Use the WurlWriter to try it out
