@@ -1,7 +1,7 @@
 # Changes
 
 ## Latest
-* Removed passing headers into ClientBase, you set headers via the DSL `header "Accept", "application/json"`
+* Removed passing headers into ClientBase, you set headers via the DSL `header "Accept", "application/json"`, see [#36](https://github.com/zipmark/rspec_api_documentation/pull/36)
 * url_prefix now has a leading `/` and no trailing `/`
 
 ## 0.6.0
