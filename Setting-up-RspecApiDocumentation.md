@@ -3,7 +3,7 @@
 Add RspecApiDocumentation to your Gemfile
 
 ```ruby
-gem 'rspec_api_documentation', :git => "git://github.com/zipmark/rspec_api_documentation.git"
+gem 'rspec_api_documentation'
 ```
 
 Bundle it!
