@@ -2,12 +2,15 @@
 
 Add RspecApiDocumentation to your Gemfile
 
-    gem 'rspec_api_documentation', :git => "git://github.com/zipmark/rspec_api_documentation.git"
+```ruby
+gem 'rspec_api_documentation', :git => "git://github.com/zipmark/rspec_api_documentation.git"
+```
 
 Bundle it!
 
-    $ bundle
-
+```bash
+$ bundle
+```
 
 ## Configuration
 
@@ -23,18 +26,24 @@ See the example app for how to use the DSL.
 
 The gem contains a Railtie that defines a rake task for generating docs easily with Rails.
 
-    $ rake docs:generate
+```bash
+$ rake docs:generate
+```
 
 If you are not using Rails, you can use Rake with the following Task:
 
-    require 'rspec/core/rake_task'
+```ruby
+require 'rspec/core/rake_task'
 
-    desc 'Generate API request documentation from API specs'
-      RSpec::Core::RakeTask.new('docs:generate') do |t|
-      t.pattern = 'spec/acceptance/**/*_spec.rb'
-      t.rspec_opts = ["--format RspecApiDocumentation::ApiFormatter"]
-    end
+desc 'Generate API request documentation from API specs'
+  RSpec::Core::RakeTask.new('docs:generate') do |t|
+  t.pattern = 'spec/acceptance/**/*_spec.rb'
+  t.rspec_opts = ["--format RspecApiDocumentation::ApiFormatter"]
+end
+```
 
 If you are not using Rake:
 
-    $ rspec spec/ --format RspecApiDocumentation::ApiFormatter
+```bash
+$ rspec spec/ --format RspecApiDocumentation::ApiFormatter
+```
