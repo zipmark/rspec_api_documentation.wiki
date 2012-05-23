@@ -2,18 +2,20 @@
 
 This test describes an `Orders` resource that supports the HTTP POST verb. The test defines a `name` parameter. There is one example, which creates an Order with the name parameter bound to "My Order." When this example is run, the document `orders/creating_an_order.html` will be generated.
 
-       resource "Orders" do
-          parameter :name
+```ruby
+resource "Orders" do
+  parameter :name
 
-          let(:name) { "My Order" }
+  let(:name) { "My Order" }
 
-          post "/orders" do
-            example "Creating an order" do
-              do_request
-              # make assertions on last_response
-            end
-          end
-       end
+  post "/orders" do
+    example "Creating an order" do
+      do_request
+      # make assertions on last_response
+    end
+  end
+end
+```
 
 ## Example Group Methods
 
@@ -21,21 +23,25 @@ This test describes an `Orders` resource that supports the HTTP POST verb. The t
 
 Create a set of documentation examples that go together. Acts as a describe block.
 
-       resource "Orders" do
-       end
+```ruby
+resource "Orders" do
+end
+```
 
 ### get, post, put, delete
 
 The method that will be sent along with the url. The following example will create a post to `/orders`.
 
-       resource "Orders" do
-          parameter :name
+```ruby
+resource "Orders" do
+  parameter :name
 
-          let(:name) { "My Order" }
+  let(:name) { "My Order" }
 
-          post "/orders" do
-          end
-       end
+  post "/orders" do
+  end
+end
+```
 
 ### parameter
 
@@ -43,20 +49,24 @@ List a parameter on the outputted documentation. Also will send a `let()` variab
 
 `{ :name => "My Order" }`
 
-       resource "Orders" do
-          parameter :name
+```ruby
+resource "Orders" do
+  parameter :name
 
-          let(:name) { "My Order" }
-       end
+  let(:name) { "My Order" }
+end
+```
 
 ### required_parameters
 
 This lists parameters on the outputted documentation as required.
 
-       resource "Orders" do
-          parameter :id
-          required_parameters :id
-       end
+```ruby
+resource "Orders" do
+  parameter :id
+  required_parameters :id
+end
+```
 
 ### scope_parameters
 
@@ -64,12 +74,14 @@ This scopes parameters that are sent underneath a key. In the following example 
 
 `{ :order => { :name => "My Order" } }`
 
-       resource "Orders" do
-          parameter :name
-          scope_parameters :order, [:name]
+```ruby
+resource "Orders" do
+  parameter :name
+  scope_parameters :order, [:name]
 
-          let(:name) { "My Order" }
-       end
+  let(:name) { "My Order" }
+end
+```
 
 ### callback
 
@@ -95,21 +107,25 @@ Get a hash of parameters that will be sent. In the following example the params 
 
 `{ :name => "My Order" }`
 
-       resource "Orders" do
-          parameter :name
+```ruby
+resource "Orders" do
+  parameter :name
 
-          let(:name) { "My Order" }
-       end
+  let(:name) { "My Order" }
+end
+```
 
 ### query_string
 
 Data that will be sent as a query string instead of post data. Used in GET requests. In the following example the request will be `GET /orders?name=My+Order`.
 
-       resource "Orders" do
-          parameter :name
+```ruby
+resource "Orders" do
+  parameter :name
 
-          let(:name) { "My Order" }
+  let(:name) { "My Order" }
 
-          get "/orders" do
-          end
-       end
+  get "/orders" do
+  end
+end
+```
