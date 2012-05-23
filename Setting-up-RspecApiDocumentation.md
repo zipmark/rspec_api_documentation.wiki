@@ -42,6 +42,13 @@ desc 'Generate API request documentation from API specs'
 end
 ```
 
+or
+
+```ruby
+require 'rspec_api_documentation'
+load 'tasks/docs.rake'
+```
+
 If you are not using Rake:
 
 ```bash
