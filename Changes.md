@@ -1,6 +1,7 @@
 # Changes
 
 ## Latest
+* Added `response_status` alias to `status` if you have status as a variable in a spec
 * Removed passing headers into ClientBase, you set headers via the DSL `header "Accept", "application/json"`, see [#36](https://github.com/zipmark/rspec_api_documentation/pull/36)
   * If you are subclassing any client base and overriding the headers call, it now accepts a fourth parameter, `headers`, that are the headers based on the specs.
 * url_prefix now has a leading `/` and no trailing `/`
