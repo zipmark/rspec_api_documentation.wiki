@@ -105,21 +105,47 @@ end
 
 ### callback
 
+This is complicated. See https://www.relishapp.com/zipmark/rspec-api-documentation/docs/document-callbacks
+
 ### trigger_callback
+
+Pass this method a block which, when evaluated, will cause the application to make a request to `callback_url`.
 
 ## Example methods
 
 ### callback_url
 
+Defines the destination of the callback.
+
+For an example, see: https://www.relishapp.com/zipmark/rspec-api-documentation/docs/document-callbacks
+
+### client
+
+Returns the test client which makes requests and documents the responses. You can override client as long as it conforms to a simple interface.
+
 ### do_callback
+
+This will evaluate the block passed to `trigger_callback`, which should cause the application under test to make a callback request.
 
 ### do_request
 
 Sends the request to the app.
 
-### last_response
+### no_doc
 
-The last response from the app.
+If you wish to make a request via the client that should not be included in your documentation, do it inside of a no_doc block.
+
+```ruby
+resource "Orders" do
+  get "/" do
+    example_request "Getting the root" do
+      no_doc do
+        client.get("/another_request")
+      end
+    end
+  end
+end
+```
 
 ### params
 
@@ -134,6 +160,18 @@ resource "Orders" do
   let(:name) { "My Order" }
 end
 ```
+
+### response_body
+
+Returns a string containing the response body from the previous request.
+
+### response_headers
+
+Returns a hash of the response headers from the previous request.
+
+### status, response_status
+
+Returns the numeric status code from the response, eg. 200. `response_status` is an alias to status because status is commonly a parameter.
 
 ### query_string
 
