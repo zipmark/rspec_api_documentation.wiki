@@ -1,5 +1,7 @@
 ### example
 
+This is just RSpec's built in example method, we hook into the metadata surrounding it. `it` could also be used.
+
 This test describes an `Orders` resource that supports the HTTP POST verb. The test defines a `name` parameter. There is one example, which creates an Order with the name parameter bound to "My Order." When this example is run, the document `orders/creating_an_order.html` will be generated.
 
 ```ruby
@@ -11,6 +13,24 @@ resource "Orders" do
   post "/orders" do
     example "Creating an order" do
       do_request
+      # make assertions on last_response
+    end
+  end
+end
+```
+
+### example_request
+
+The same as example, except it does the request as the first step. Only assertions are required in the block. You can also pass it a hash to be sent to do_request.
+
+```ruby
+resource "Orders" do
+  parameter :name
+
+  let(:name) { "My Order" }
+
+  post "/orders" do
+    example_request "Creating an order", :name => "Other name" do
       # make assertions on last_response
     end
   end
