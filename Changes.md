@@ -1,6 +1,8 @@
 # Changes
 
 ## Latest
+
+## 0.8.0
 * Add an empty space between multiple responses in combined text writer
 * Writer for IODocs [thanks [areina](http://github.com/areina)]
 * Support multibyte descriptions [thanks [mataki](http://github.com/mataki)]
