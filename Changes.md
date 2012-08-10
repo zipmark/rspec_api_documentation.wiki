@@ -1,6 +1,14 @@
 # Changes
 
 ## Latest
+* Writer for IODocs [thanks areina]
+* Support multibyte descriptions [thanks mataki]
+
+## 0.7.1
+* Fix flipped request and response keys in template
+
+## 0.7.0
+* Combined text writer for Raddocs
 * Added `api_name` configuration, which affects the HTML output.
 * Added `response_status` alias to `status` if you have status as a variable in a spec
 * Removed passing headers into ClientBase, you set headers via the DSL `header "Accept", "application/json"`, see [#36](https://github.com/zipmark/rspec_api_documentation/pull/36)
