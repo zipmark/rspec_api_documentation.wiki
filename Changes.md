@@ -1,8 +1,9 @@
 # Changes
 
 ## Latest
-* Writer for IODocs [thanks areina]
-* Support multibyte descriptions [thanks mataki]
+* Add an empty space between multiple responses in combined text writer
+* Writer for IODocs [thanks [areina](http://github.com/areina)]
+* Support multibyte descriptions [thanks [mataki](http://github.com/mataki)]
 
 ## 0.7.1
 * Fix flipped request and response keys in template
