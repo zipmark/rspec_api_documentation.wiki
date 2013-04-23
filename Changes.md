@@ -5,6 +5,11 @@
 
 ## 0.9.0
 * Letting a header, [example](https://github.com/zipmark/rspec_api_documentation/commit/bcf93786fb74218585f4fa15a7d1727a4d826902#L1R439)
+* Serialize arrays and hashes properly, [pr](https://github.com/zipmark/rspec_api_documentation/pull/51)
+* Fix for do_request and extra parameters containing path params and query string params, [pr](https://github.com/zipmark/rspec_api_documentation/pull/53)
+* Fix curl output, [pr](https://github.com/zipmark/rspec_api_documentation/pull/60)
+* Add route and method to outputted JSON, [pr](https://github.com/zipmark/rspec_api_documentation/pull/61)
+* Allow nil params, [pr](https://github.com/zipmark/rspec_api_documentation/pull/62)
 
 ## 0.8.0
 * Add an empty space between multiple responses in combined text writer
