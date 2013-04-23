@@ -1,5 +1,8 @@
 # Changes
 
+## 0.9.2
+* Add deprecation notices for Wurl and notice for assets being removed in HTML output.
+
 ## 0.9.1
 * Update cURL output for HEAD and PATCH
 
