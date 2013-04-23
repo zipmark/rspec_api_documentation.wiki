@@ -1,6 +1,9 @@
 # Changes
 
-## Latest
+## 0.9.1
+* Update cURL output for HEAD and PATCH
+
+## 0.9.0
 * Letting a header, [example](https://github.com/zipmark/rspec_api_documentation/commit/bcf93786fb74218585f4fa15a7d1727a4d826902#L1R439)
 
 ## 0.8.0
