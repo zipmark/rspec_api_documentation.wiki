@@ -1,5 +1,8 @@
 # Changes
 
+## Latest
+* Remove assets, [pr](https://github.com/zipmark/rspec_api_documentation/pull/66)
+
 ## 0.9.2
 * Add deprecation notices for Wurl and notice for assets being removed in HTML output.
 
