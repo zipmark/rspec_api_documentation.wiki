@@ -1,7 +1,12 @@
 # Changes
 
 ## Latest
-* Remove assets, [pr](https://github.com/zipmark/rspec_api_documentation/pull/66)
+* Remove assets, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/66)
+* Move writers into RspecApiDocumentation::Writers namespace
+* Remove unknown class Examplegroup, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/68)
+* Fixed: If only the exclusion filter was set then it was ignored
+* Better format of cURL headers, [issue](https://github.com/zipmark/rspec_api_documentation/issues/70)
+
 
 ## 0.9.2
 * Add deprecation notices for Wurl and notice for assets being removed in HTML output.
@@ -11,11 +16,11 @@
 
 ## 0.9.0
 * Letting a header, [example](https://github.com/zipmark/rspec_api_documentation/commit/bcf93786fb74218585f4fa15a7d1727a4d826902#L1R439)
-* Serialize arrays and hashes properly, [pr](https://github.com/zipmark/rspec_api_documentation/pull/51)
-* Fix for do_request and extra parameters containing path params and query string params, [pr](https://github.com/zipmark/rspec_api_documentation/pull/53)
-* Fix curl output, [pr](https://github.com/zipmark/rspec_api_documentation/pull/60)
-* Add route and method to outputted JSON, [pr](https://github.com/zipmark/rspec_api_documentation/pull/61)
-* Allow nil params, [pr](https://github.com/zipmark/rspec_api_documentation/pull/62)
+* Serialize arrays and hashes properly, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/51)
+* Fix for do_request and extra parameters containing path params and query string params, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/53)
+* Fix curl output, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/60)
+* Add route and method to outputted JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/61)
+* Allow nil params, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/62)
 
 ## 0.8.0
 * Add an empty space between multiple responses in combined text writer
