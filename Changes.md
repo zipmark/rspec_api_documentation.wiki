@@ -1,6 +1,8 @@
 # Changes
 
 ## Latest
+
+## 1.0.0
 * Remove assets, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/66)
 * Move writers into RspecApiDocumentation::Writers namespace
 * Remove unknown class Examplegroup, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/68)
