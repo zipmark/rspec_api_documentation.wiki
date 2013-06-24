@@ -6,6 +6,7 @@
 * Remove unknown class Examplegroup, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/68)
 * Fixed: If only the exclusion filter was set then it was ignored
 * Better format of cURL headers, [issue](https://github.com/zipmark/rspec_api_documentation/issues/70)
+* Generate nicer JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/75)
 
 
 ## 0.9.2
