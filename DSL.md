@@ -5,6 +5,9 @@ This is just RSpec's built in example method, we hook into the metadata surround
 This test describes an `Orders` resource that supports the HTTP POST verb. The test defines a `name` parameter. There is one example, which creates an Order with the name parameter bound to "My Order." When this example is run, the document `orders/creating_an_order.html` will be generated.
 
 ```ruby
+require 'spec_helper'
+require 'rspec_api_documentation/dsl'
+
 resource "Orders" do
   parameter :name
 
