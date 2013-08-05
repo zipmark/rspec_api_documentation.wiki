@@ -1,3 +1,5 @@
+In short, you need to set the header and set raw_post to json.
+
 ```ruby
 resource "Order" do
   header "Content-Type", "application/json"
