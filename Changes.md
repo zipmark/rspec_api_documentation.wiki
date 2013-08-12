@@ -1,6 +1,8 @@
 # Changes
 
 ## Latest
+
+## 1.1.0
 * Update minimum RSpec to 2.14
 * Deprecate `required_parameters` for `:require => true` options on `parameter` calls
 * Deprecate `scope_parameters` for `:scope => 'scope'` options on `parameter` calls
