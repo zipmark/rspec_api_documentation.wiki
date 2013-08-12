@@ -3,6 +3,7 @@
 ## Latest
 * Update minimum RSpec to 2.14
 * Deprecate `required_parameters` for `:require => true` options on `parameter` calls
+* Deprecate `scope_parameters` for `:scope => 'scope'` options on `parameter` calls
 * Move default folder to `doc/api`, [issue](https://github.com/zipmark/rspec_api_documentation/issues/81)
 
 ## 1.0.0
