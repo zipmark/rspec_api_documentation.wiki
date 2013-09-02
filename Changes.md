@@ -2,7 +2,7 @@
 
 ## Latest
 * Remove deprecated DSL methods
-* Add in textile writer
+* Add in textile writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/83)
 * Allow `parameter` to not be call for extra parameters to work, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/87)
 
 ## 1.1.0
