@@ -4,6 +4,7 @@
 * Remove deprecated DSL methods
 * Add in textile writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/83)
 * Allow `parameter` to not be call for extra parameters to work, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/87)
+* Set headers in example level, [issue](https://github.com/zipmark/rspec_api_documentation/issues/86)
 
 ## 1.1.0
 * Update minimum RSpec to 2.14
