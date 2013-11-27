@@ -1,7 +1,14 @@
 # Changes
 
 ## Latest
-
+* Strip out non ascii characters in generated documentation, [issue](https://github.com/zipmark/rspec_api_documentation/pull/93)
+* All writers inherit from base writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/97)
+* Add writer that appends to generated documentation instead of completely overwriting, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/97)
+* Require ruby 2.0.0 to pass on travis
+* No longer require webmock unless you're using OAuth2MACClient
+* Escape cURL header values, [issue](https://github.com/zipmark/rspec_api_documentation/issues/101)
+* Allow cURL header filtering, [issue](https://github.com/zipmark/rspec_api_documentation/issues/42)
+* Remove ruby 1.9.2 support on travis
 ## 2.0.0
 * Remove deprecated DSL methods
 * Add in textile writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/83)
