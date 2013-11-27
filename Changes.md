@@ -9,6 +9,7 @@
 * Escape cURL header values, [issue](https://github.com/zipmark/rspec_api_documentation/issues/101)
 * Allow cURL header filtering, [issue](https://github.com/zipmark/rspec_api_documentation/issues/42)
 * Remove ruby 1.9.2 support on travis
+
 ## 2.0.0
 * Remove deprecated DSL methods
 * Add in textile writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/83)
