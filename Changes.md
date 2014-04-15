@@ -1,6 +1,14 @@
 # Changes
 
 ## Latest
+
+## 3.0.0
+* Add config options `#response_headers_to_include` and `#request_headers_to_include`, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/118)
+* Fix cURL generation when nil headers are passed, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/119)
+* Add license to gemspec, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/115)
+* Rake task to generate docs in same order as specs, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/114)
+* Pull out a cURL user when using basic auth, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/108), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/110)
+* Fix uploaded data breaking docs generation, [issue](https://github.com/zipmark/rspec_api_documentation/issues/39)
 * Strip out non ascii characters in generated documentation, [issue](https://github.com/zipmark/rspec_api_documentation/pull/93)
 * All writers inherit from base writer, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/97)
 * Add writer that appends to generated documentation instead of completely overwriting, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/97)
