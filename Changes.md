@@ -2,6 +2,10 @@
 
 ## Latest
 
+## 3.1.0
+* Restrict to rspec version 2.x
+* Markdown format, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/120)
+
 ## 3.0.0
 * Add config options `#response_headers_to_include` and `#request_headers_to_include`, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/118)
 * Fix cURL generation when nil headers are passed, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/119)
