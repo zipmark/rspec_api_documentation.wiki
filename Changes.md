@@ -1,6 +1,10 @@
 # Changes
 
 ## Latest
+* Set gem version requirements in the gemspec
+* Upgrade to rspec 3, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/133)
+* Support non-ascii characters in description, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/137)
+* Add response_field DSL, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/137)
 
 ## 3.1.0
 * Restrict to rspec version 2.x
