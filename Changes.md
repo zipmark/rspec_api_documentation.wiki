@@ -1,6 +1,12 @@
 # Changes
 
 ## Latest
+
+## 4.1.0
+* Set a default post body formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/142)
+* Use Rack::Utils.parse_nested_query instead of a custom implementation, [issue](https://github.com/zipmark/rspec_api_documentation/issues/140)
+
+## 4.0.0
 * Set gem version requirements in the gemspec
 * Upgrade to rspec 3, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/133)
 * Support non-ascii characters in description, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/137)
