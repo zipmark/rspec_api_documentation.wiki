@@ -2,6 +2,12 @@
 
 ## Latest
 
+# 4.2.0
+* Ensure response_body is escaped in html_example template, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/148)
+* Add basic stylesheet to generated HTML, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/150)
+* Don't generate JSON if `raw_post` is defined, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/156)
+* Remove rspec version strictness, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/159)
+
 ## 4.1.0
 * Set a default post body formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/142)
 * Use Rack::Utils.parse_nested_query instead of a custom implementation, [issue](https://github.com/zipmark/rspec_api_documentation/issues/140)
