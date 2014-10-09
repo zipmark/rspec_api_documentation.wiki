@@ -2,6 +2,12 @@
 
 ## Latest
 
+# 4.3.0
+* Fix required css style, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/163)
+* encoding request_body to utf-8 for Chinese post params, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/164)
+* Make DSL work with config.disable_monkeypatching!, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/166)
+* Add HttpTestClient, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/131)
+
 # 4.2.0
 * Ensure response_body is escaped in html_example template, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/148)
 * Add basic stylesheet to generated HTML, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/150)
