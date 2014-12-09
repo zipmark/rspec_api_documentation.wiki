@@ -8,7 +8,7 @@
 * Remove explanation escaping, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/174)
 * Add explanation method to documentation, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/172)
 * Add acceptance to RSpec::Rails::DIRECTORY_MAPPINGS, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/169)
-* Remove <p> style from default stylesheet, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/173)
+* Remove `<p>` style from default stylesheet, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/173)
 * ClientBase#clean_out_uploaded_data
 
 # 4.3.0
