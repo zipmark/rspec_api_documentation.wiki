@@ -2,6 +2,15 @@
 
 ## Latest
 
+* Fix for `#to_json` on empty hash creating bad params payload, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/184)
+* extra_params use Hash#deep_merge! instead of merge, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/182)
+* Show headers section only if the associated string is present, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/170)
+* Remove explanation escaping, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/174)
+* Add explanation method to documentation, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/172)
+* Add acceptance to RSpec::Rails::DIRECTORY_MAPPINGS, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/169)
+* Remove <p> style from default stylesheet, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/173)
+* ClientBase#clean_out_uploaded_data
+
 # 4.3.0
 * Fix required css style, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/163)
 * encoding request_body to utf-8 for Chinese post params, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/164)
