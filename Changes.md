@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 4.4.0
+
 * Fix for `#to_json` on empty hash creating bad params payload, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/184)
 * extra_params use Hash#deep_merge! instead of merge, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/182)
 * Show headers section only if the associated string is present, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/170)
