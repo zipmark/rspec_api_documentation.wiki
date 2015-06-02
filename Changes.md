@@ -12,8 +12,6 @@
 * Add acceptance to RSpec::Rails::DIRECTORY_MAPPINGS, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/169)
 * Remove `<p>` style from default stylesheet, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/173)
 * ClientBase#clean_out_uploaded_data
-* Fix for `#to_json` on empty hash creating bad params payload, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/184)
-* extra_params use Hash#deep_merge! instead of merge, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/182)
 * Configuration for disabling the `status` DSL
 * Allow resource name be a Class, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/190)
 * Remove leading slashes from dirname, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/191)
