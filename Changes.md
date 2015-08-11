@@ -2,6 +2,10 @@
 
 ## Latest
 
+* added 'route' url and http 'method' for all JsonIndex examples, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/210)
+* `disable_dsl_*` methods documentation
+*  Ability to set nested scopes, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/221)
+
 ## 4.4.0
 
 * Fix for `#to_json` on empty hash creating bad params payload, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/184)
