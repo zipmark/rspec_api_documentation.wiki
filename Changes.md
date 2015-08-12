@@ -4,7 +4,9 @@
 
 * added 'route' url and http 'method' for all JsonIndex examples, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/210)
 * `disable_dsl_*` methods documentation
-*  Ability to set nested scopes, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/221)
+* Ability to set nested scopes, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/221)
+* Remove ASCII_8BIT encoded data from response body
+* Pretty print JSON in response body
 
 ## 4.4.0
 
