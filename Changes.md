@@ -7,6 +7,9 @@
 * Ability to set nested scopes, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/221)
 * Remove ASCII_8BIT encoded data from response body
 * Pretty print JSON in response body
+* Set value of nested params, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/224)
+* Infer parameter description from scope, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/225)
+* Only load railtie if `Rails::Railtie` is defined, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/231)
 
 ## 4.4.0
 
