@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 4.6.0
+
 * infer response_field description from name + scope, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/226)
 * Fix Content-Type Header, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/240)
 
