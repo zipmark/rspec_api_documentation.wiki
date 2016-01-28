@@ -1,6 +1,11 @@
 # Changes
 
 ## Latest
+* JSON Content-Type matcher is more inclusive, [pull request]https://github.com/zipmark/rspec_api_documentation/pull/242)
+* rename config post_body_formatter to be request_body_formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/244(
+* Pass rspec the right --order option (`default` or `defined`), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/245)
+* Allow Class Resources, call `#to_s` for defined resource_name, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/238)
+* Ensure that DIRECTORY_MAPPINGS is available, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/257)
 
 ## 4.6.0
 
