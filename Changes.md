@@ -1,6 +1,14 @@
 # Changes
 
 ## Latest
+
+## 4.8.0
+
+* Update license, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/266)
+* remove json as a runtime dependency, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/278)
+* Add a writer for Slate, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/282)
+
+## 4.7.0
 * JSON Content-Type matcher is more inclusive, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/242)
 * rename config post_body_formatter to be request_body_formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/244)
 * Pass rspec the right --order option (`default` or `defined`), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/245)
