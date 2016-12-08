@@ -9,6 +9,7 @@
 * Custom parameter method, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/312)
 * Remove all windows-illegal characters from filenames, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/300)
 * Make SlateWriter output cURL cmd in separate tab, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/295)
+* Escape query_strings in DSL , [pull request](https://github.com/zipmark/rspec_api_documentation/pull/297)
 
 ## 4.8.0
 
