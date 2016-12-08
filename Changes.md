@@ -2,6 +2,12 @@
 
 ## Latest
 
+* Feature/slate generator tweaks, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/287)
+* Another attempt at adding explanations to resources, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/269)
+* Use tables to represent markdown parameters, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/265)
+* Ignore case sensitivity when filtering headers, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/274)
+* Custom parameter method, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/312)
+
 ## 4.8.0
 
 * Update license, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/266)
