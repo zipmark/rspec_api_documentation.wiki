@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 4.9.0
+
 * Feature/slate generator tweaks, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/287)
 * Another attempt at adding explanations to resources, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/269)
 * Use tables to represent markdown parameters, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/265)
