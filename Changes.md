@@ -7,6 +7,7 @@
 * Use tables to represent markdown parameters, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/265)
 * Ignore case sensitivity when filtering headers, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/274)
 * Custom parameter method, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/312)
+* Remove all windows-illegal characters from filenames, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/300)
 
 ## 4.8.0
 
