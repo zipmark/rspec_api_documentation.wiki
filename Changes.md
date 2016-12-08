@@ -11,6 +11,7 @@
 * Make SlateWriter output cURL cmd in separate tab, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/295)
 * Escape query_strings in DSL , [pull request](https://github.com/zipmark/rspec_api_documentation/pull/297)
 * Fix formatting of nested response_field scopes, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/291)
+* Rely on tilde versioning for rspec, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/260)
 
 ## 4.8.0
 
