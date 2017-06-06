@@ -2,6 +2,14 @@
 
 ## Latest
 
+* Use tables to represent markdown response fields, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/318)
+* Use direct path to rake file, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/332)
+* Turn off URL globbing parser for curl get requests, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/335)
+* Fixes example: incompatibility with Ruby >= 2.4 (Integer unification), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/336)
+* Clean out uploaded data from arrays, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/310)
+* Fix Slate template, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/346)
+* Adds API Blueprint, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/313)
+
 ## 4.9.0
 
 * Feature/slate generator tweaks, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/287)
