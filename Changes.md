@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 5.0.0
+
 * Use tables to represent markdown response fields, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/318)
 * Use direct path to rake file, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/332)
 * Turn off URL globbing parser for curl get requests, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/335)
