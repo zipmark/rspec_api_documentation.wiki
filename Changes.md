@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 5.1.0
+
 * Allow skipping documentation for a whole spec, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/351)
 * Add common api description before resources sections (closes #354), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/356)
 * Fix integer as header value, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/349)
