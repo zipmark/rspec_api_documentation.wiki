@@ -2,6 +2,11 @@
 
 ## Latest
 
+* Allow skipping documentation for a whole spec, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/351)
+* Add common api description before resources sections (closes #354), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/356)
+* Fix integer as header value, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/349)
+* Don't evaluate original parameter name when custom method is provided , [pull request](https://github.com/zipmark/rspec_api_documentation/pull/352)
+
 ## 5.0.0
 
 * Use tables to represent markdown response fields, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/318)
