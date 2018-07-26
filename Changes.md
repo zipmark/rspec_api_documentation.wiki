@@ -2,6 +2,17 @@
 
 ## Latest
 
+* Recognize JSON API response as JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/367)
+* Parameters accept a value option for fixed values, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/369)
+* Fixes undefining client_method when set to the same client_method, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/372)
+* Remove special chars from dirnames, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/378)
+* Fix API blueprint documentation, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/373)
+* Change extension for Markdown from .markdown to .md, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/366)
+* Change Json classnames to JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/359)
+* Add index template and api explanation for Slate formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/375)
+* Slate resource explanation, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/379)
+* Add OpenAPI Specification support (Version 2.0), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/347)
+
 ## 5.1.0
 
 * Allow skipping documentation for a whole spec, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/351)
