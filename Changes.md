@@ -2,6 +2,8 @@
 
 ## Latest
 
+## 6.0.0
+
 * Recognize JSON API response as JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/367)
 * Parameters accept a value option for fixed values, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/369)
 * Fixes undefining client_method when set to the same client_method, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/372)
