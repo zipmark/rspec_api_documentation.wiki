@@ -14,6 +14,8 @@
 * Add index template and api explanation for Slate formatter, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/375)
 * Slate resource explanation, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/379)
 * Add OpenAPI Specification support (Version 2.0), [pull request](https://github.com/zipmark/rspec_api_documentation/pull/347)
+* API Blueprint view object respects required: false for parameters now, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/388)
+* Documentation obromios, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/387)
 
 ## 5.1.0
 
