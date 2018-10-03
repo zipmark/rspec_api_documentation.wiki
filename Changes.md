@@ -2,6 +2,11 @@
 
 ## Latest
 
+## 6.1.0
+
+* backward compatibility to use json or JSON in format configuration, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/399)
+* Fixes API Blueprint route's always grouping, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/400)
+
 ## 6.0.0
 
 * Recognize JSON API response as JSON, [pull request](https://github.com/zipmark/rspec_api_documentation/pull/367)
